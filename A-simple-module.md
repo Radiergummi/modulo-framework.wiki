@@ -31,11 +31,13 @@ CSS:
 
 HTML:  
 
-	<div class="module" role="content">
+	<div class="module">
 	    <header>
 	         <h1>Header Text</h1>
 	    </header>
-	    <div role="content">Lorem.</div>
+	    <div role="content">
+	
+	    </div>
 	    <footer>
 	         <h1>Footer Text</h1>
 	    </footer>
