@@ -33,13 +33,13 @@ CSS:
 
 
 HTML:  
-        <ul role="list" data-type="stack-vertical">
-            <li class="rich">
-                <div class="media"></div>
-                <div class="text">Erstens</div>
-            </li>
-            <li>Zweitens</li>
-            <li>Drittens</li>
-            <li>Viertens</li>
-            <li>Fünftens</li>
-        </ul>
+	<ul role="list" data-type="stack-vertical">
+		<li class="rich">
+			<div class="media"></div>
+			<div class="text">Erstens</div>
+		</li>
+		<li>Zweitens</li>
+		<li>Drittens</li>
+		<li>Viertens</li>
+		<li>Fünftens</li>
+	</ul>
