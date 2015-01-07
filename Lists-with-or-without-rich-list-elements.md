@@ -33,6 +33,7 @@ CSS:
 
 
 HTML:  
+
 	<ul role="list" data-type="stack-vertical">
 		<li class="rich">
 			<div class="media"></div>
